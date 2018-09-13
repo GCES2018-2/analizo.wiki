@@ -12,10 +12,11 @@ Adotou-se a prática de pull-requests, isso quer dizer que se manterá a _branch
 ### PRs Externos
 Ao se completar uma feature, serão geradas releases que por sua vez serão submetidas ao repositório oficial do Analizo.
 
-# Requisitos Iniciais
+## Requisitos Iniciais
 
-Foram identificados junto ao cliente 2 features principais:
-* Automação do deploy Doxyparse e Analizo
+Foram identificados junto ao cliente algumas frentes principais para trabalho:
+* Automação do deploy Doxyparse 
+* Automação do deploy Analizo
 * Melhorar a portabilidade da ferramenta
 
 Resolveu-se utilizar o quadro kanban do GitHub, centralizado no repositório do Analizo, para melhor acompanhamento e monitoramento do projeto. Para a próxima sprint foi sugerido pelo cliente iniciar com a automação do doxyparse. Para tal foi acordado que o time deverá quebrar essa feature em partes menores, utilizando do quadro kanban.
