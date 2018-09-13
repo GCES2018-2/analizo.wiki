@@ -1,6 +1,6 @@
 # Planejamento
 
-# Metodologia de Desenvolvimento
+## Metodologia de Desenvolvimento
 Foi definido inicialmente entre o time que o modelo de desenvolvimento seria através de pareamento de duplas. Isso porém, até que fosse necessário. Isso quer dizer que quando o time se sentir engajado o suficiente, poderá trabalhar individualmente. 
 
 ## Política de Branches e Pull Requests
