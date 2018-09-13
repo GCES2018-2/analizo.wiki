@@ -19,5 +19,4 @@ Foram identificados junto ao cliente algumas frentes principais para trabalho:
 * Automação do deploy Analizo
 * Melhorar a portabilidade da ferramenta
 
-Resolveu-se utilizar o quadro kanban do GitHub, centralizado no repositório do Analizo, para melhor acompanhamento e monitoramento do projeto. Para a próxima sprint foi sugerido pelo cliente iniciar com a automação do doxyparse. Para tal foi acordado que o time deverá quebrar essa feature em partes menores, utilizando do quadro kanban.
-
+Resolveu-se utilizar o quadro kanban/issues do GitHub, centralizado no repositório do Analizo, para melhor acompanhamento e monitoramento do projeto. 
