@@ -4,8 +4,7 @@ Na Sprint 0 ainda não havia sido homologado trabalho em duplas, foi uma decisã
 
 ## _Checklist_ Backlog da Sprint
 
-Conhecer o projeto/ferramenta
-
+* Conhecer o projeto/ferramenta
 * Instalar o ambiente
 * Levantar principais issues
 * Documentar sprint
