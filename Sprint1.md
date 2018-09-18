@@ -7,8 +7,8 @@
 
 ## _Checklist_ Trabalhos Realizados
 
-[X] Documentar sprint 0
-[X] Documentar sprint 1
+- [X] Documentar sprint 0
+- [X] Documentar sprint 1
 
 ## _Checklist_ Dívidas
 
