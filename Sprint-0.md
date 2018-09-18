@@ -18,6 +18,6 @@ Na Sprint 0 ainda não havia sido homologado trabalho em duplas, foi uma decisã
 
 ## _Checklist_ Dívidas
 
-- [ ] Documentar sprint 0
+- [X] Documentar sprint 0
 - [ ] Desenhar stack de deploy Doxyparse
 
