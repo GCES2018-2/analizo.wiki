@@ -5,19 +5,20 @@ Na Sprint 0 ainda não havia sido homologado trabalho em duplas, foi uma decisã
 ## _Checklist_ Backlog da Sprint
 
 Conhecer o projeto/ferramenta
-- [] Instalar o ambiente
-Levantar principais issues
-Documentar sprint
-Desenhar stack de deploy Doxyparse
+
+* Instalar o ambiente
+* Levantar principais issues
+* Documentar sprint
+* Desenhar stack de deploy Doxyparse
 
 ## _Checklist_ Trabalhos Realizados
 
-Conhecer o projeto/ferramenta
-Instalar o ambiente
-Levantar principais issues
+- [X] Conhecer o projeto/ferramenta
+- [X] Instalar o ambiente
+- [X] Levantar principais issues
 
 ## _Checklist_ Dívidas
 
-Documentar sprint
-Desenhar stack de deploy Doxyparse
+- [ ] Documentar sprint
+- [ ] Desenhar stack de deploy Doxyparse
 
