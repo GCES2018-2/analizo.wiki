@@ -11,6 +11,8 @@
 - [X] Documentar sprint 1
 - [X] Desenhar stack de deploy Doxyparse
 
+![](imgs/stack_doxyparse.png)
+
 ## _Checklist_ Dívidas
 
 - Nenhuma
