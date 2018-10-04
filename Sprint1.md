@@ -9,6 +9,7 @@
 
 - [X] Documentar sprint 0
 - [X] Documentar sprint 1
+- [X] Desenhar stack de deploy Doxyparse
 
 ## _Checklist_ Dívidas
 
